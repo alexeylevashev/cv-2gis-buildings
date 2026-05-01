@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Tile cache
+tiles_z*/
+.cache/
+
+# Outputs
+out/
+results/
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qix
+*.qmd
+*.png
+
+# Examples (committed only specific files via !-rule)
+examples/*.png
+examples/*.gpkg
+
+# IDE
+.idea/
+.vscode/
+*.swp
